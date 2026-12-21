@@ -225,56 +225,56 @@ release.
 
 These are stated here rather than discovered later.
 
-- **Picture, music and resource formats.** The ST range's own image, sound and
+- Picture, music and resource formats. The ST range's own image, sound and
   GEM resource formats are not previewed. They open in the hex editor.
-- **Filenames drawn in the ST character set.** A name is decoded as Latin-1 so
+- Filenames drawn in the ST character set. A name is decoded as Latin-1 so
   that writing it back produces the identical bytes. The ST font's glyphs below
   code 32, such as the musical notes some disks use in an extension, are not
   yet drawn.
-- **The 1.44 MiB high-density geometry.** It is created, read and written as a
+- The 1.44 MiB high-density geometry. It is created, read and written as a
   sector image. The complete flux round trip for it has not been measured on
   hardware, so an HFE or SCP at that density is not yet claimed as verified end
   to end.
-- **Container repacking.** When an MSA or DIM is updated in place, the writer
+- Container repacking. When an MSA or DIM is updated in place, the writer
   chooses the shortest encoding rather than reproducing the exact packing the
   original tool chose. The result is a valid container with the same sectors,
   not a byte-identical rebuild of the source file.
-- **Preservation captures.** Read when the SPS decoder library
+- Preservation captures. Read when the SPS decoder library
   (`libcapsimage`) is installed, and refused with a plain explanation when it
   is not. That library is source-available under a non-commercial licence, so
   it is not bundled; [docs/IPF-GUIDE.md](docs/IPF-GUIDE.md) covers building it,
   where the workbench looks for it, and what a capture can and cannot become.
-- **HFE and SCP creation.** Creating or converting a flux container needs the
+- HFE and SCP creation. Creating or converting a flux container needs the
   HxC converter, which the Docker image and the native packages build. A bare
   checkout reports it as unavailable rather than writing an unverified image.
-- **Hard-disk driver loaders.** A driver whose distribution carries no
+- Hard-disk driver loaders. A driver whose distribution carries no
   root-sector loader, AHDI and ICD Pro among them, keeps that loader inside its
   own installer, which is Atari code this application does not run. Open a
   drive the driver has already prepared and Prepare copies both its loaders
   from there, keeping a copy in the boot loaders folder so later drives need
   no such drive open; otherwise run the driver's installer once, or boot the
   drive driverless under EmuTOS. The preparation says which applies.
-- **Firmware.** No Atari TOS ROM is shipped or downloaded, and none can be:
+- Firmware. No Atari TOS ROM is shipped or downloaded, and none can be:
   TOS is not free to redistribute. The bundled EmuTOS 1.4 boots every machine
   in the range, so the emulator works without one. Point a profile at a TOS ROM
   you own when you need the release the software was written against.
-- **The shipped ROM identity catalogue lists EmuTOS only.** A ROM identity is
+- The shipped ROM identity catalogue lists EmuTOS only. A ROM identity is
   keyed by the exact SHA-256 of an image, so an entry only means anything once
   someone has hashed a ROM they hold. Building a per-owner catalogue of real
   TOS ROMs is a backlog item.
-- **Remote control of the emulator.** Hatari's control socket is supported by
+- Remote control of the emulator. Hatari's control socket is supported by
   the command builder, but nothing in the application drives a running session
   through it yet. A managed run is watched, not driven.
-- **Cheat verification.** Correlating a debugger watchpoint with a candidate
+- Cheat verification. Correlating a debugger watchpoint with a candidate
   automatically is the one remaining piece of the cheat workflow. Until it
   lands the tester records the observations and the interface labels them as
   tester supplied.
-- **Archives.** ZIP and LZH archives are read in-tree and their members can be
+- Archives. ZIP and LZH archives are read in-tree and their members can be
   extracted into writable media. The LZH decoder covers `-lh0-`, `-lh4-`
   through `-lh7-` and directory entries, and names any other method rather than
   guessing at it. Editing a member in place, without extracting it first, is
   not yet supported.
-- **Real hardware.** The Python, JavaScript and browser suites and the AMD64,
+- Real hardware. The Python, JavaScript and browser suites and the AMD64,
   ARM64 and ARMv7 image builds run on every commit, and the Debian and Ubuntu
   packages for all three architectures are built for every release. The
   real-hardware gate, with an edited disk on a real ST or STE and a prepared

@@ -62,21 +62,21 @@ start and size in 512-byte sectors, all big-endian), the bad-sector list at
 root sector is executable. The engine reads three extensions of that layout
 and one alternative:
 
-- **XGM chains.** An entry with id `XGM` points at a sector holding another
+- XGM chains. An entry with id `XGM` points at a sector holding another
   table. Its first entry is a partition whose start is relative to that
   sector; its second entry, if it is `XGM`, points at the next table relative
   to the first XGM sector. The walk is the one in the Linux kernel's
   `block/partitions/atari.c`. `create --partitions 5` and above writes this
   chain, leaving one sector free in front of every partition from the fourth.
-- **ICD tables.** Eight extra entries at 0x156 ahead of the standard four,
+- ICD tables. Eight extra entries at 0x156 ahead of the standard four,
   for twelve partitions in a flat table. Read when the first of them has the
   exists flag and a known id; written with `scheme="icd"`.
-- **Byte-swapped images.** IDE and CompactFlash dumps often store every 16-bit
+- Byte-swapped images. IDE and CompactFlash dumps often store every 16-bit
   word with its bytes exchanged (Hatari's `--ide-swap`). The root sector is
   tried as-is and then swapped. A swapped disk carries `byte_swapped = True`,
   and `partition_reader` hands back a reader that swaps every read and write,
   so the volume code never sees the difference.
-- **MBR tables.** A PC master boot record (0x55AA at 0x1FE) with FAT types
+- MBR tables. A PC master boot record (0x55AA at 0x1FE) with FAT types
   0x01, 0x04, 0x06 and 0x0E, and extended chains of type 0x05 and 0x0F. TOS 4,
   HDDRIVER, MiNT and Hatari all accept one. Reported with `scheme = "mbr"`;
   written with `scheme="mbr"` for up to four primary partitions.

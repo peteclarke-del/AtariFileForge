@@ -286,11 +286,11 @@ refused rather than copied in and left inert.
 that holds a program. Two things are checked, and only one of them has a repair,
 because only one of them has an answer that can be proved:
 
-* **A program that is not a program.** A file named `.PRG` whose first word is
+* A program that is not a program. A file named `.PRG` whose first word is
   not `0x601A`, or whose header declares more text and data than the file holds,
   would be refused by TOS. This is reported and never rewritten: what the right
   bytes would have been is not knowable from here.
-* **A desktop record naming a file that is not there.** A `#G`, `#F`, `#P`,
+* A desktop record naming a file that is not there. A `#G`, `#F`, `#P`,
   `#Y` or `#X` record that installs a program which is not on the volume cannot
   start anything. Removing it is offered as a repair, and it takes nothing away.
 
