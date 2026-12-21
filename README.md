@@ -326,10 +326,10 @@ suspected vulnerabilities through the private process in
 - The [private collection guide](docs/COLLECTION-GUIDE.md) covers web and Linux
   desktop indexing, stale revisions, reports, backups, privacy boundaries and
   the configured Online Library sources.
-- The [cheat-candidate analysis guide](docs/CHEAT-ANALYSIS-GUIDE.md) covers
+- The [cheat-candidate analysis guide](docs/CHEAT-CANDIDATES.md) covers
   BASIC and machine-code evidence, confidence, online references and safe
   emulator verification.
-- The [release checklist](docs/RELEASE-CHECKLIST.md) defines the
+- The [release checklist](docs/RELEASE-GATE.md) defines the
   generated-media, fault-injection, benchmark, browser and real-hardware gates.
 - The [product backlog](docs/BACKLOG.md) records what is finished and what is
   not, and is the authority whenever this handbook and the code disagree.
@@ -753,7 +753,7 @@ recommends an emulator watchpoint or control-flow check. Optional online title
 identification and configured specialist searches can locate published
 research, but never modify the image or claim that similarly named software has
 identical bytes. See the
-[cheat-candidate analysis guide](docs/CHEAT-ANALYSIS-GUIDE.md).
+[cheat-candidate analysis guide](docs/CHEAT-CANDIDATES.md).
 
 For a machine-code candidate with an exact file offset, select the result and
 choose **Prepare guarded patch**. The patch builder requires the watched
@@ -2774,7 +2774,7 @@ A healthy response looks like:
 {"engine":"atarinut","status":"ok","version":"0.6.1"}
 ```
 
-The [release checklist](docs/RELEASE-CHECKLIST.md) defines the full gate. Its
+The [release checklist](docs/RELEASE-GATE.md) defines the full gate. Its
 automated rows are evidenced by the CI and release workflow runs on the tagged
 commit. Its real-hardware rows have not been recorded for this release.
 

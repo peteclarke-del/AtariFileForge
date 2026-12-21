@@ -1,7 +1,7 @@
 # Atari File Forge backlog
 
 This backlog records the state of the port to the Atari ST range. It is
-separate from the [release checklist](RELEASE-CHECKLIST.md): the checklist is a
+separate from the [release checklist](RELEASE-GATE.md): the checklist is a
 repeatable validation gate, this page records product work that is not
 finished.
 

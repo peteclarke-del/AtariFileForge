@@ -25,20 +25,20 @@ that match the running frontend.
 | Prepare a drive, and install a floppy onto it by staging or with its own installer | [Preparing a drive and installing floppies](INSTALL-GUIDE.md) |
 | Inspect, compare, build, patch or program TOS and cartridge ROMs | [ROM image handbook](ROM-GUIDE.md) |
 | Read a preservation capture that records the physical disk | [IPF and preservation captures](IPF-GUIDE.md) |
-| Build and validate a release | [Release checklist](RELEASE-CHECKLIST.md) |
+| Build and validate a release | [Release checklist](RELEASE-GATE.md) |
 | Review the current release, 0.6.1 | [Atari File Forge 0.6.1 notes](releases/0.6.1.md) |
 | Contribute code or documentation | [Contribution guide](../CONTRIBUTING.md) |
 | Understand maintainership and project decisions | [Project governance](../GOVERNANCE.md) |
 | Report a vulnerability | [Security policy](../SECURITY.md) |
 | Check dependency, emulator and firmware licence boundaries | [Third-party notices](../THIRD_PARTY_NOTICES.md) |
 | Ask for support or report conduct concerns | [Support](../SUPPORT.md) and [code of conduct](../CODE_OF_CONDUCT.md) |
-| Review validation evidence | The CI run on the released commit; see the [release checklist](RELEASE-CHECKLIST.md) |
+| Review validation evidence | The CI run on the released commit; see the [release checklist](RELEASE-GATE.md) |
 | Review completed and outstanding product improvements | [Product backlog](BACKLOG.md) |
 | Audit the firmware shipped with the application | [Firmware notes](../firmware/README.md) |
 | Review the engine's GEMDOS integration and format limits | [Atarinut GEMDOS support](ATARINUT-GEMDOS-SUPPORT.md) |
 | Automate creation, validation, imports, comparison and patching | [Headless CLI and deterministic recipes](CLI-GUIDE.md) |
 | Catalogue owned images and find cross-image duplicates or missing titles | [Private collection catalogue](COLLECTION-GUIDE.md) |
-| Find possible lives, energy, timer or collision modifications in game code | [Cheat-candidate analysis](CHEAT-ANALYSIS-GUIDE.md) |
+| Find possible lives, energy, timer or collision modifications in game code | [Cheat-candidate analysis](CHEAT-CANDIDATES.md) |
 | Complete a task while the application is open | Select **Help** in the application header |
 
 ## Capability map
@@ -101,7 +101,7 @@ code. Proven machine-code changes can be saved as exact-hash guarded patches;
 the host-private library matches the complete file hash and original bytes,
 then applies through an automatic checkpoint. Runtime observations remain
 tester supplied until managed watchpoint correlation is complete. See the
-[cheat analysis guide](CHEAT-ANALYSIS-GUIDE.md).
+[cheat analysis guide](CHEAT-CANDIDATES.md).
 
 ### Identify what a disk is and how it starts
 
