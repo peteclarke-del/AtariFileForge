@@ -33,9 +33,6 @@ from atarinut.tosrom import (
 
 REPO = Path(__file__).resolve().parent.parent
 EMUTOS_DIR = REPO / "firmware" / "emutos"
-MAIN_CHECKOUT_TOS = Path(
-    "~/ownCloud/Projects/Personal Projects/Utilities/Atari File Forge/firmware/tos"
-)
 
 #: Size, base, compatibility version word, country code and PAL flag.
 EMUTOS_IMAGES = {
@@ -65,7 +62,6 @@ def tos_directory() -> Path | None:
     if configured:
         candidates.append(Path(configured))
     candidates.append(REPO / "firmware" / "tos")
-    candidates.append(MAIN_CHECKOUT_TOS)
     return next((path for path in candidates if path.is_dir()), None)
 
 
