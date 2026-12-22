@@ -79,7 +79,7 @@ HxCFloppyEmulator command-line converter (`hxcfe`) and its private libraries,
 so HFE creation, opening and verified saving work without a separate host
 installation. GTK, Libadwaita, WebKit and PyGObject remain distribution
 packages so security updates continue to come from APT. The
-[HFE, SCP and HxCFE guide](HFE-HXC-GUIDE.md) documents its package paths and direct
+[HFE, SCP and HxCFE guide](hfe-hxc.md) documents its package paths and direct
 runtime check.
 
 Release filenames identify `deb13` or `ubuntu24.04` and use the Debian
@@ -184,7 +184,7 @@ floppies are written with automatic read-back verification. HFE can be written,
 but its raw bitcell representation does not support automatic verification.
 
 The complete safety and troubleshooting workflow is in the
-[physical floppy guide](PHYSICAL-FLOPPY-GUIDE.md).
+[physical floppy guide](physical-floppy.md).
 
 ## Emulator paths
 
@@ -206,7 +206,7 @@ search. No TOS ROM is needed to start: the bundled EmuTOS boots any machine
 whose TOS is absent, and the emulator status says which ROM was chosen and
 why. The Workbench profile still selects the machine, additions and emulator,
 and a missing executable is reported before launch. The
-[emulator guide](EMULATOR-GUIDE.md) lists every option each machine receives.
+[emulator guide](emulator.md) lists every option each machine receives.
 
 ## Update and remove
 

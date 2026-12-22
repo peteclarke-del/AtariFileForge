@@ -90,7 +90,7 @@ For the machine in the hardware profile:
 The emulator status reports which ROM was chosen and why, and a machine with
 no real TOS is never reported as unable to start: EmuTOS is always there. The
 full hand-off, including every Hatari option each machine receives, is
-described in the [emulator guide](../docs/EMULATOR-GUIDE.md).
+described in the [emulator guide](../docs/emulator.md).
 
 ## Boot floppies for the earliest machines
 

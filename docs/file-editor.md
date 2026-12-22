@@ -49,7 +49,7 @@ execution address. A program carries its own sizes instead: the `0x601A`
 header declares the text, data and uninitialised (BSS) segment lengths, the
 symbol-table length, the `_p_flags` long and the absolute-relocation word.
 **File > Properties** edits the attribute byte and the datestamp and nothing
-else. See the [catalogue metadata guide](FILE-METADATA-GUIDE.md) before
+else. See the [catalogue metadata guide](file-metadata.md) before
 changing an entry whose original values matter.
 
 Content detection uses evidence in this order:
@@ -561,7 +561,7 @@ alike, which keeps the capability checks honest rather than spread across
 several tools with different gaps. The machines are the ST, the Mega ST, the
 STE, the Mega STE, the TT030 and the Falcon030, and each is started with the
 `--machine`, `--memsize`, `--cpulevel`, `--cpuclock` and `--monitor` values its
-profile implies. See the [emulator guide](EMULATOR-GUIDE.md) for the exact
+profile implies. See the [emulator guide](emulator.md) for the exact
 command each machine receives.
 
 Firmware is looked for in two places. A real TOS ROM you supply is preferred,

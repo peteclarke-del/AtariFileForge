@@ -171,7 +171,7 @@ period.
 There is deliberately no comment option and no load or execution address.
 GEMDOS records none of them. A program carries its own header giving the text,
 data and uninitialised sizes, and the loader reads that. The
-[file metadata guide](FILE-METADATA-GUIDE.md) sets out what a directory entry
+[file metadata guide](file-metadata.md) sets out what a directory entry
 can and cannot hold.
 
 Filename, folder and metadata rules belong to the destination filing system
@@ -319,7 +319,7 @@ lossless.
 
 HFE work uses the same bundled HxCFloppyEmulator converter (`hxcfe`) as the
 graphical application. Docker and native release packages carry the executable
-and its libraries. See the [HFE, SCP and HxCFE guide](HFE-HXC-GUIDE.md) for the
+and its libraries. See the [HFE, SCP and HxCFE guide](hfe-hxc.md) for the
 supported layouts and for the encode, decode and byte-comparison save gate.
 
 ## Safety notes

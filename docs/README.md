@@ -14,17 +14,17 @@ that match the running frontend.
 | Install, update, back up or troubleshoot the Docker service | [Installation and operations](INSTALLATION.md) |
 | Install or develop the native Linux application | [Linux desktop application](LINUX-DESKTOP.md) |
 | Build for Windows, macOS or an RPM-based Linux | [Windows, macOS and RPM builds](CROSS-PLATFORM.md) |
-| Read or write real disks with Greaseweazle or a floppy controller | [Physical floppy guide](PHYSICAL-FLOPPY-GUIDE.md) |
-| Open, create, edit, verify or troubleshoot HFE or SCP flux images, or export an image to another compatible format | [HFE, SCP and export guide](HFE-HXC-GUIDE.md) |
-| Hand an image to the emulator, and choose between your own TOS and the bundled EmuTOS | [Emulator guide](EMULATOR-GUIDE.md) |
-| Build a checked Gotek, SD card, CF card, host folder or ACSI drive | [Hardware deployment assistant](HARDWARE-DEPLOYMENT-GUIDE.md) |
+| Read or write real disks with Greaseweazle or a floppy controller | [Physical floppy guide](physical-floppy.md) |
+| Open, create, edit, verify or troubleshoot HFE or SCP flux images, or export an image to another compatible format | [HFE, SCP and export guide](hfe-hxc.md) |
+| Hand an image to the emulator, and choose between your own TOS and the bundled EmuTOS | [Emulator guide](emulator.md) |
+| Build a checked Gotek, SD card, CF card, host folder or ACSI drive | [Hardware deployment assistant](hardware-deployment.md) |
 | Review the mandatory web and desktop parity rules | [Web and desktop platform contract](PLATFORM-CONTRACT.md) |
 | Understand every supported media family and normal workflow | [Main project handbook](../README.md) |
-| Edit BASIC, configuration files, machine code, archives or binary data | [File editor and code analysis](FILE-EDITOR-GUIDE.md) |
-| Inspect, preserve or edit GEMDOS attributes and datestamps | [Atari file catalogue metadata](FILE-METADATA-GUIDE.md) |
-| Prepare a drive, and install a floppy onto it by staging or with its own installer | [Preparing a drive and installing floppies](INSTALL-GUIDE.md) |
-| Inspect, compare, build, patch or program TOS and cartridge ROMs | [ROM image handbook](ROM-GUIDE.md) |
-| Read a preservation capture that records the physical disk | [IPF and preservation captures](IPF-GUIDE.md) |
+| Edit BASIC, configuration files, machine code, archives or binary data | [File editor and code analysis](file-editor.md) |
+| Inspect, preserve or edit GEMDOS attributes and datestamps | [Atari file catalogue metadata](file-metadata.md) |
+| Prepare a drive, and install a floppy onto it by staging or with its own installer | [Preparing a drive and installing floppies](install.md) |
+| Inspect, compare, build, patch or program TOS and cartridge ROMs | [ROM image handbook](rom.md) |
+| Read a preservation capture that records the physical disk | [IPF and preservation captures](ipf.md) |
 | Build and validate a release | [Release checklist](RELEASE-GATE.md) |
 | Review the current release, 0.6.1 | [Atari File Forge 0.6.1 notes](releases/0.6.1.md) |
 | Contribute code or documentation | [Contribution guide](../CONTRIBUTING.md) |
@@ -36,8 +36,8 @@ that match the running frontend.
 | Review completed and outstanding product improvements | [Product backlog](BACKLOG.md) |
 | Audit the firmware shipped with the application | [Firmware notes](../firmware/README.md) |
 | Review the engine's GEMDOS integration and format limits | [Atarinut GEMDOS support](ATARINUT-GEMDOS-SUPPORT.md) |
-| Automate creation, validation, imports, comparison and patching | [Headless CLI and deterministic recipes](CLI-GUIDE.md) |
-| Catalogue owned images and find cross-image duplicates or missing titles | [Private collection catalogue](COLLECTION-GUIDE.md) |
+| Automate creation, validation, imports, comparison and patching | [Headless CLI and deterministic recipes](cli.md) |
+| Catalogue owned images and find cross-image duplicates or missing titles | [Private collection catalogue](collection.md) |
 | Find possible lives, energy, timer or collision modifications in game code | [Cheat-candidate analysis](CHEAT-CANDIDATES.md) |
 | Complete a task while the application is open | Select **Help** in the application header |
 
@@ -91,7 +91,7 @@ as annotated disassembly, archives open as file hierarchies, and other binary
 data opens in the hex editor. The editor includes search and replace, history,
 safe save and save-as operations, local export, folding, language help, BASIC
 formatting and guarded source transformations. See the
-[editor handbook](FILE-EDITOR-GUIDE.md) for the exact save and byte-sync rules.
+[editor handbook](file-editor.md) for the exact save and byte-sync rules.
 
 Open one BASIC or machine-code file and use **Tools → Find cheat candidates**
 for a read-only gameplay-state report. It distinguishes strong,
@@ -130,7 +130,7 @@ Use **Tools → Build hardware deployment** to create a validated Gotek, SD
 card, CF card, host folder or ACSI drive package from the open image. The assistant
 works on an isolated snapshot, shows exact paths and SHA-256 values, and writes
 the installation, verification and rollback procedure into the downloaded
-ZIP. See the [deployment guide](HARDWARE-DEPLOYMENT-GUIDE.md).
+ZIP. See the [deployment guide](hardware-deployment.md).
 
 ### Preserve and recover work
 
@@ -148,7 +148,7 @@ manifest export, host-file import, container conversion, compaction, comparison 
 guarded patches. Mutating commands have a dry-run
 mode with stable JSON status and exit codes. Completed commands can record a
 versioned recipe containing exact source hashes and replayable non-secret
-decisions. See the [CLI guide](CLI-GUIDE.md).
+decisions. See the [CLI guide](cli.md).
 
 ### Catalogue a collection
 
@@ -159,7 +159,7 @@ locations and machines, identifies exact
 cross-image content and title variants, maintains a wanted-title list and marks
 entries stale when an open image revision changes. Full database backup/import
 and a smaller report export remain separate. See the
-[collection guide](COLLECTION-GUIDE.md).
+[collection guide](collection.md).
 
 ## Documentation conventions
 

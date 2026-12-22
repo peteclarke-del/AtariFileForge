@@ -242,7 +242,7 @@ These are stated here rather than discovered later.
 - Preservation captures. Read when the SPS decoder library
   (`libcapsimage`) is installed, and refused with a plain explanation when it
   is not. That library is source-available under a non-commercial licence, so
-  it is not bundled; [docs/IPF-GUIDE.md](docs/IPF-GUIDE.md) covers building it,
+  it is not bundled; [docs/ipf.md](docs/ipf.md) covers building it,
   where the workbench looks for it, and what a capture can and cannot become.
 - HFE and SCP creation. Creating or converting a flux container needs the
   HxC converter, which the Docker image and the native packages build. A bare
@@ -300,21 +300,21 @@ suspected vulnerabilities through the private process in
 - The [Atarinut GEMDOS engine notes](docs/ATARINUT-GEMDOS-SUPPORT.md) are the
   exact reference for boot sectors, FAT widths, partition tables, geometry and
   the TOS limits.
-- The [ROM image handbook](docs/ROM-GUIDE.md) is the deeper technical reference
+- The [ROM image handbook](docs/rom.md) is the deeper technical reference
   for TOS and cartridge headers, decoded structures, ROM Workbench, patches and
   programmers.
-- The [emulator guide](docs/EMULATOR-GUIDE.md) covers how Hatari is found, how
+- The [emulator guide](docs/emulator.md) covers how Hatari is found, how
   firmware is chosen, and exactly what each machine is started with.
-- The [HFE, SCP and export guide](docs/HFE-HXC-GUIDE.md) covers the flux
+- The [HFE, SCP and export guide](docs/hfe-hxc.md) covers the flux
   containers, the bundled converter and the verified save.
-- The [preservation capture guide](docs/IPF-GUIDE.md) covers the optional
+- The [preservation capture guide](docs/ipf.md) covers the optional
   decoder library and what a capture can become.
-- The [physical floppy guide](docs/PHYSICAL-FLOPPY-GUIDE.md) covers optional
+- The [physical floppy guide](docs/physical-floppy.md) covers optional
   Greaseweazle setup, the floppy-controller adapter, supported images,
   verification and safe cancellation.
-- The [hardware deployment guide](docs/HARDWARE-DEPLOYMENT-GUIDE.md) covers the
+- The [hardware deployment guide](docs/hardware-deployment.md) covers the
   Gotek, SD-card, CompactFlash, host-folder and ACSI targets.
-- The [file catalogue metadata guide](docs/FILE-METADATA-GUIDE.md) covers the
+- The [file catalogue metadata guide](docs/file-metadata.md) covers the
   attribute byte, the datestamp, and what GEMDOS deliberately does not record.
 - The [installation guide](docs/INSTALLATION.md) covers Docker, Debian
   packages, Raspberry Pi builds, updates, retained sessions and common
@@ -323,7 +323,7 @@ suspected vulnerabilities through the private process in
   native file handling, XDG storage and emulator configuration.
 - The [platform contract](docs/PLATFORM-CONTRACT.md) defines the mandatory
   parity boundary between browser and native hosts.
-- The [private collection guide](docs/COLLECTION-GUIDE.md) covers web and Linux
+- The [private collection guide](docs/collection.md) covers web and Linux
   desktop indexing, stale revisions, reports, backups, privacy boundaries and
   the configured Online Library sources.
 - The [cheat-candidate analysis guide](docs/CHEAT-CANDIDATES.md) covers
@@ -348,9 +348,9 @@ suspected vulnerabilities through the private process in
 
 Three guides still describe the previous platform's media and are being
 rewritten: the [file editor and code analysis
-handbook](docs/FILE-EDITOR-GUIDE.md), the [headless CLI
-guide](docs/CLI-GUIDE.md) and the [drive preparation and install
-guide](docs/INSTALL-GUIDE.md). They are linked here for completeness. Do not
+handbook](docs/file-editor.md), the [headless CLI
+guide](docs/cli.md) and the [drive preparation and install
+guide](docs/install.md). They are linked here for completeness. Do not
 rely on them for Atari behaviour until the backlog row that covers them is
 checked.
 
@@ -883,7 +883,7 @@ The File Properties dialog updates the attribute byte and the datestamp without
 changing file content. GEMDOS records nothing else about a file, so nothing
 else is offered: there is no comment field and no load address in a directory
 entry, and the application does not invent one. Read the
-[file catalogue metadata guide](docs/FILE-METADATA-GUIDE.md) for the exact
+[file catalogue metadata guide](docs/file-metadata.md) for the exact
 representation and a verification checklist.
 
 **View → Show synchronized bytes** follows the source caret or selected
@@ -933,7 +933,7 @@ firmware. Apply the profile to the pane that should use it. Tests attach the
 current bootable image, use bounded run times, and retain standard output,
 standard error and return status in project history. Raw server command fields
 and deployment command overrides are deliberately not exposed. The
-[emulator guide](docs/EMULATOR-GUIDE.md) lists the exact options each machine
+[emulator guide](docs/emulator.md) lists the exact options each machine
 is started with.
 
 Every machine needs a TOS. A real TOS ROM you supply is preferred, because it
@@ -1015,7 +1015,7 @@ exactly the kind of split that only shows up in the field. Use File or the row
 download arrow to export any member.
 
 The complete operational and technical reference will be in the
-[file editor and code analysis handbook](docs/FILE-EDITOR-GUIDE.md), which is
+[file editor and code analysis handbook](docs/file-editor.md), which is
 still being rewritten for the Atari media.
 
 ### Raw image and file hex editor
@@ -1184,7 +1184,7 @@ operation receives one automatic undo checkpoint.
 
 **Being finished as this is published.** The five targets and their
 verification steps are an unchecked backlog row. The
-[deployment guide](docs/HARDWARE-DEPLOYMENT-GUIDE.md) is accurate about what
+[deployment guide](docs/hardware-deployment.md) is accurate about what
 each package holds and what installing it involves; the assistant that builds
 them is not complete in this build.
 
@@ -1599,7 +1599,7 @@ and catalogue instead.
   Attributes are shown in the fixed six-letter `rhsvda` form.
 - Editing the attribute byte or the datestamp changes the directory entry in
   place and does not rewrite the file payload.
-- Read the [file catalogue metadata guide](docs/FILE-METADATA-GUIDE.md) for the
+- Read the [file catalogue metadata guide](docs/file-metadata.md) for the
   format-specific representation, sidecar syntax, metadata priority and a
   practical verification checklist.
 - Choose **File → Insert Folder & Contents** or drop a host folder to import a
@@ -1840,7 +1840,7 @@ has been produced. This matters because an apparently normal catalogue can
 coexist with non-sector protection data that a filesystem editor cannot
 represent.
 
-See the [HFE, SCP and export guide](docs/HFE-HXC-GUIDE.md) for the complete
+See the [HFE, SCP and export guide](docs/hfe-hxc.md) for the complete
 opening, creation, guarded-save, package-layout and troubleshooting procedures.
 
 ## SCP flux captures and exporting to another format
@@ -1920,7 +1920,7 @@ often does not, and the difference is the protection itself. Fuzzy bits, long
 tracks, non-standard sector sizes and out-of-place sector identifiers survive
 only in the capture and are reported rather than placed. If no standard sector
 is recovered, the open is refused with the reason rather than handing you an
-empty disk. See [docs/IPF-GUIDE.md](docs/IPF-GUIDE.md) for building the library
+empty disk. See [docs/ipf.md](docs/ipf.md) for building the library
 and where the workbench looks for it.
 
 ## Working with ROM images
@@ -1971,7 +1971,7 @@ fixed at 14 bytes and nothing else moves.
 address, decoded identity and programmed percentage of each
 bank](app/static/help/rom-pane.png)
 
-The dedicated [ROM image handbook](docs/ROM-GUIDE.md) contains the complete
+The dedicated [ROM image handbook](docs/rom.md) contains the complete
 field reference, supported layouts, Workbench instructions, physical programmer
 transform order, patch safeguards and troubleshooting guide.
 
