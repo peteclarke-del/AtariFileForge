@@ -42,6 +42,11 @@
   <url type="homepage">https://github.com/peteclarke-del/AtariFileForge</url>
   <url type="bugtracker">https://github.com/peteclarke-del/AtariFileForge/issues</url>
   <releases>
+    <release version="0.6.2" date="2027-01-01">
+      <description>
+        <p>Updates the bundled Gunicorn web server to 27.0.1 and builds the container image on Python 3.15. No feature changes.</p>
+      </description>
+    </release>
     <release version="0.6.1" date="2026-10-16">
       <description>
         <p>Expands the Online Library with twelve Atari ST sources, including the Atari Document Archive and improved Atarimania downloads. Fixes folder imports to preserve their directory structure and stages downloaded disk software on GEMDOS hard disks when it cannot be installed automatically.</p>

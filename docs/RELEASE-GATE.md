@@ -21,7 +21,7 @@ machine, and no automated result should be read as covering them.
 Record the intended version before starting:
 
 ```bash
-export RELEASE_VERSION=0.6.1
+export RELEASE_VERSION=0.6.2
 test "$(cat VERSION)" = "$RELEASE_VERSION"
 ```
 
